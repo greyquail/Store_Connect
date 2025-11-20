@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StoreConnect India - Connect Your Store to All of India</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Landing Page -->
+    <div id="landing-page" class="page active">
+        <!-- Header -->
+        <header class="header">
+            <div class="container">
+                <div class="header-content">
+                    <div class="logo">
+                        <h1 class="logo-text">StoreConnect</h1>
+                        <span class="logo-subtitle">India</span>
+                    </div>
+                    <div class="header-buttons">
+                        <button class="btn btn-secondary" onclick="showSignIn()">Sign In</button>
+                        <button class="btn btn-primary" onclick="showSignUp()">Get Started</button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <h1 class="hero-title">Connect Your Store to <span class="text-blue">All of India</span></h1>
+                <p class="hero-subtitle">Zero setup fees. Minimal commission. Maximum reach. Empower your local store with nationwide delivery using India Post services.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary btn-large" onclick="showDualInterface()">
+                        <span class="icon">🏪</span>
+                        Start Selling Now - Free
+                    </button>
+                    <button class="btn btn-secondary btn-large">
+                        <span class="icon">🏪</span>
+                        Shop Local Stores
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features">
+            <div class="container">
+                <div class="features-grid" id="features-grid">
+                    <!-- Features will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust Badges -->
+        <section class="trust-badges">
+            <div class="container">
+                <div class="trust-content">
+                    <div class="trust-item">
+                        <span class="trust-icon">✓</span>
+                        <span class="trust-text">5-minute setup</span>
+                    </div>
+                    <div class="trust-item">
+                        <span class="trust-icon">✓</span>
+                        <span class="trust-text">Government verified</span>
+                    </div>
+                    <div class="trust-item">
+                        <span class="trust-icon">✓</span>
+                        <span class="trust-text">24/7 support</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <h3 class="footer-title">StoreConnect India</h3>
+                        <p class="footer-description">Empowering local stores to reach customers nationwide with minimal cost and maximum authenticity.</p>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon">📘</a>
+                            <a href="#" class="social-icon">🐦</a>
+                            <a href="#" class="social-icon">📷</a>
+                            <a href="#" class="social-icon">💼</a>
+                        </div>
+                    </div>
+                    <div class="footer-section">
+                        <h4 class="footer-section-title">For Stores</h4>
+                        <ul class="footer-links">
+                            <li><a href="#">Register Store</a></li>
+                            <li><a href="#">Seller Dashboard</a></li>
+                            <li><a href="#">Bulk Upload</a></li>
+                            <li><a href="#">Analytics</a></li>
+                            <li><a href="#">Support</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <h3 class="footer-bottom-title">Why Choose StoreConnect India?</h3>
+                    <p class="footer-bottom-text">Built specifically for Indian businesses with government integration and local insights</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Dual Interface Page -->
+    <div id="dual-interface-page" class="page">
+        <div class="container">
+            <div class="dual-interface">
+                <button class="btn btn-secondary back-btn" onclick="showLanding()">&larr; Back</button>
+                <h2 class="dual-title">Dual Experience Platform</h2>
+                <p class="dual-subtitle">Optimized interfaces for both store owners and customers</p>
+                <div class="interface-toggle">
+                    <button class="toggle-btn active" onclick="showStoreOwner()" id="store-toggle">For Store Owners</button>
+                    <button class="toggle-btn" onclick="showCustomer()" id="customer-toggle">For Customers</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Store Owner Dashboard -->
+    <div id="store-dashboard" class="page">
+        <div class="dashboard-header">
+            <div class="container">
+                <button class="btn btn-secondary back-btn" onclick="showDualInterface()">&larr; Back</button>
+                <h2 class="dashboard-title">Store Dashboard</h2>
+                <p class="dashboard-subtitle">Welcome back, Store Owner</p>
+            </div>
+        </div>
+
+        <div class="container">
+            <!-- Metrics Cards -->
+            <div class="metrics-grid" id="metrics-grid">
+                <!-- Metrics will be populated by JavaScript -->
+            </div>
+
+            <!-- Quick Actions -->
+            <section class="quick-actions">
+                <h3 class="section-title">Quick Actions</h3>
+                <div class="actions-grid" id="actions-grid">
+                    <!-- Actions will be populated by JavaScript -->
+                </div>
+            </section>
+
+            <!-- Recent Orders -->
+            <section class="recent-orders">
+                <h3 class="section-title">Recent Orders</h3>
+                <div class="orders-list" id="orders-list">
+                    <!-- Orders will be populated by JavaScript -->
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- Customer Dashboard -->
+    <div id="customer-dashboard" class="page">
+        <div class="container">
+            <button class="btn btn-secondary back-btn" onclick="showDualInterface()">&larr; Back</button>
+            <h2 class="customer-title">Customer Dashboard</h2>
+            <p class="customer-subtitle">Discover local stores across India</p>
+            <div class="customer-content">
+                <div class="search-section">
+                    <input type="text" class="form-control" placeholder="Search for products or stores...">
+                    <button class="btn btn-primary">Search</button>
+                </div>
+                <div class="category-grid">
+                    <div class="category-card">
+                        <span class="category-icon">📱</span>
+                        <h4>Electronics</h4>
+                    </div>
+                    <div class="category-card">
+                        <span class="category-icon">👕</span>
+                        <h4>Fashion</h4>
+                    </div>
+                    <div class="category-card">
+                        <span class="category-icon">🏠</span>
+                        <h4>Home &amp; Garden</h4>
+                    </div>
+                    <div class="category-card">
+                        <span class="category-icon">📚</span>
+                        <h4>Books</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Authentication Pages -->
+    <div id="signin-page" class="page">
+        <div class="container">
+            <button class="btn btn-secondary back-btn" onclick="showLanding()">&larr; Back</button>
+            <div class="auth-container">
+                <h2 class="auth-title">Sign In to StoreConnect</h2>
+                <form id="signin-form" class="auth-form">
+                    <div class="form-group">
+                        <input type="email" id="signin-email" class="form-control" placeholder="Email Address" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="password" id="signin-password" class="form-control" placeholder="Password" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full-width">Sign In</button>
+                </form>
+                <p class="auth-footer">Don't have an account? <a href="#" onclick="showSignUp()">Sign up here</a></p>
+            </div>
+        </div>
+    </div>
+
+    <div id="signup-page" class="page">
+        <div class="container">
+            <button class="btn btn-secondary back-btn" onclick="showLanding()">&larr; Back</button>
+            <div class="auth-container">
+                <h2 class="auth-title">Join StoreConnect India</h2>
+                <div class="user-type-selector">
+                    <button type="button" class="user-type-btn active" onclick="selectUserType('customer')" id="customer-type">Customer</button>
+                    <button type="button" class="user-type-btn" onclick="selectUserType('store_owner')" id="store-type">Store Owner</button>
+                </div>
+                <form id="signup-form" class="auth-form">
+                    <input type="hidden" id="user-type" value="customer">
+                    <div class="form-group">
+                        <input type="text" id="signup-name" class="form-control" placeholder="Full Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="signup-email" class="form-control" placeholder="Email Address" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="password" id="signup-password" class="form-control" placeholder="Password" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="signup-phone" class="form-control" placeholder="Phone Number" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Pincode (Any valid Indian pincode accepted)</label>
+                        <select id="signup-pincode" class="form-control" required>
+                            <option value="">Enter Your Pincode (110001-855117)</option>
+                        </select>
+                        <small style="color: var(--text-secondary); margin-top: 4px; display: block;">✓ All Indian pincodes supported | Choose from list or enter custom pincode</small>
+                    </div>
+                    <div id="store-fields" class="store-fields" style="display: none;">
+                        <div class="form-group">
+                            <input type="text" id="store-name" class="form-control" placeholder="Store Name">
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="gst-number" class="form-control" placeholder="GST Number">
+                        </div>
+                        <div class="form-group">
+                            <textarea id="store-description" class="form-control" rows="3" placeholder="Store Description"></textarea>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full-width">Create Account</button>
+                </form>
+                <p class="auth-footer">Already have an account? <a href="#" onclick="showSignIn()">Sign in here</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Enhanced Customer Dashboard -->
+    <div id="customer-main" class="page">
+        <div class="dashboard-header">
+            <div class="container">
+                <div class="header-top">
+                    <h2 class="dashboard-title">Welcome to StoreConnect</h2>
+                    <button class="btn btn-secondary" onclick="logout()">Logout</button>
+                </div>
+                <div class="customer-nav">
+                    <button class="nav-btn active" onclick="showCustomerSection('browse')" id="browse-nav">Browse</button>
+                    <button class="nav-btn" onclick="showCustomerSection('cart')" id="cart-nav">Cart <span id="cart-count">0</span></button>
+                    <button class="nav-btn" onclick="showCustomerSection('orders')" id="orders-nav">My Orders</button>
+                    <button class="nav-btn" onclick="showCustomerSection('profile')" id="profile-nav">Profile</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <!-- Browse Products Section -->
+            <div id="browse-section" class="customer-section active">
+                <div class="search-filters">
+                    <div class="search-bar">
+                        <input type="text" id="product-search" class="form-control" placeholder="Search products...">
+                        <button class="btn btn-primary" onclick="searchProducts()">Search</button>
+                    </div>
+                    <div class="filters">
+                        <select id="category-filter" class="form-control">
+                            <option value="">All Categories</option>
+                            <option value="Electronics">Electronics</option>
+                            <option value="Fashion">Fashion</option>
+                            <option value="Home">Home &amp; Garden</option>
+                            <option value="Books">Books</option>
+                        </select>
+                        <select id="sort-filter" class="form-control">
+                            <option value="name">Sort by Name</option>
+                            <option value="price-low">Price: Low to High</option>
+                            <option value="price-high">Price: High to Low</option>
+                        </select>
+                    </div>
+                </div>
+                <div id="products-grid" class="products-grid"></div>
+            </div>
+
+            <!-- Shopping Cart Section -->
+            <div id="cart-section" class="customer-section">
+                <h3 class="section-title">Shopping Cart</h3>
+                <div id="cart-items" class="cart-items"></div>
+                <div id="cart-summary" class="cart-summary"></div>
+            </div>
+
+            <!-- Orders Section -->
+            <div id="orders-section" class="customer-section">
+                <h3 class="section-title">My Orders</h3>
+                <div id="customer-orders" class="orders-list"></div>
+            </div>
+
+            <!-- Profile Section -->
+            <div id="profile-section" class="customer-section">
+                <h3 class="section-title">My Profile</h3>
+                <div id="customer-profile" class="profile-content"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Enhanced Store Dashboard -->
+    <div id="store-main" class="page">
+        <div class="dashboard-header">
+            <div class="container">
+                <div class="header-top">
+                    <h2 class="dashboard-title">Store Dashboard</h2>
+                    <button class="btn btn-secondary" onclick="logout()">Logout</button>
+                </div>
+                <div class="store-nav">
+                    <button class="nav-btn active" onclick="showStoreSection('dashboard')" id="dashboard-nav">Dashboard</button>
+                    <button class="nav-btn" onclick="showStoreSection('products')" id="products-nav">Products</button>
+                    <button class="nav-btn" onclick="showStoreSection('orders')" id="store-orders-nav">Orders</button>
+                    <button class="nav-btn" onclick="showStoreSection('messages')" id="messages-nav">Messages</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <!-- Store Dashboard Section -->
+            <div id="dashboard-section" class="store-section active">
+                <div class="metrics-grid" id="store-metrics-grid"></div>
+                <div class="recent-activity">
+                    <h3 class="section-title">Recent Orders</h3>
+                    <div id="store-recent-orders"></div>
+                </div>
+            </div>
+
+            <!-- Products Management Section -->
+            <div id="products-section" class="store-section">
+                <div class="section-header">
+                    <h3 class="section-title">Manage Products</h3>
+                    <button class="btn btn-primary" onclick="showAddProduct()">Add Product</button>
+                </div>
+                <div id="store-products" class="store-products-grid"></div>
+            </div>
+
+            <!-- Orders Management Section -->
+            <div id="store-orders-section" class="store-section">
+                <h3 class="section-title">Manage Orders</h3>
+                <div id="store-orders-list"></div>
+            </div>
+
+            <!-- Messages Section -->
+            <div id="messages-section" class="store-section">
+                <h3 class="section-title">Customer Messages</h3>
+                <div id="store-messages"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Details Modal -->
+    <div id="product-modal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('product-modal')">&times;</span>
+            <div id="product-details"></div>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div id="checkout-modal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('checkout-modal')">&times;</span>
+            <h3>Checkout</h3>
+            <div id="checkout-content"></div>
+        </div>
+    </div>
+
+    <!-- Add Product Modal -->
+    <div id="add-product-modal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('add-product-modal')">&times;</span>
+            <h3>Add New Product</h3>
+            <form id="add-product-form">
+                <div class="form-group">
+                    <input type="text" id="product-name" class="form-control" placeholder="Product Name" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="product-description" class="form-control" rows="3" placeholder="Product Description" required></textarea>
+                </div>
+                <div class="form-group">
+                    <input type="number" id="product-price" class="form-control" placeholder="Price (₹)" required>
+                </div>
+                <div class="form-group">
+                    <input type="number" id="product-weight" class="form-control" placeholder="Weight (grams)" required>
+                </div>
+                <div class="form-group">
+                    <select id="product-category" class="form-control" required>
+                        <option value="">Select Category</option>
+                        <option value="Electronics">Electronics</option>
+                        <option value="Fashion">Fashion</option>
+                        <option value="Home">Home &amp; Garden</option>
+                        <option value="Books">Books</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="product-image" class="form-control" placeholder="Image URL (optional)">
+                </div>
+                <div class="form-group">
+                    <input type="number" id="product-stock" class="form-control" placeholder="Stock Quantity" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full-width">Add Product</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
